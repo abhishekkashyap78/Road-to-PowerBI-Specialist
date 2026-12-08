@@ -1,71 +1,108 @@
-# Road-to-PowerBI-Specialist
-Daily industry-level Power BI dashboard projects covering DAX, Power Query, data modeling and business intelligence.
-# 🚀 Road to Power BI Specialist – Daily Dashboard Challenge
+# 📊 Advanced Customer Churn Analysis Dashboard | Power BI
 
-Welcome to my **Power BI Specialist Journey!**
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow)
+![DAX](https://img.shields.io/badge/DAX-Advanced-blue)
+![Status](https://img.shields.io/badge/Project-Completed-success)
 
-I have taken on a challenge to become a Power BI Specialist by building and sharing industry-level Power BI projects every day.
+## 🚀 Project Overview
 
-My goal is to strengthen my Business Intelligence, data analytics, data visualization, and business problem-solving skills through hands-on projects using real-world datasets.
+This project presents an Advanced Customer Churn Analysis Dashboard developed using Microsoft Power BI.
 
-## 🎯 Challenge Objectives
+The objective is to analyze customer behavior, identify churn patterns, understand customer retention, and generate actionable business insights to help organizations reduce customer loss.
 
-- Build one Power BI project every day.
-- Master advanced DAX calculations.
-- Improve data cleaning and transformation using Power Query.
-- Develop professional and interactive dashboards.
-- Learn data modeling and Star Schema architecture.
-- Analyze real-world business datasets.
-- Generate actionable business insights.
+## 🎯 Business Objectives
 
-## 📊 Day 01 – Enterprise Sales Intelligence & Profitability Analytics
+- Analyze overall customer churn rate.
+- Identify customers who are leaving the business.
+- Understand factors affecting customer churn.
+- Analyze customer behavior across contract types.
+- Evaluate payment methods and monthly charges.
+- Improve customer retention strategies.
 
-**Project Overview:**
+## 📌 Key Dashboard Features
 
-An advanced Power BI dashboard designed to analyze sales performance, profitability, customer behavior, regional performance, and business growth.
+- Total Customers Analysis
+- Churned Customers Analysis
+- Customer Churn Rate
+- Customer Retention Analysis
+- Contract Type Analysis
+- Payment Method Analysis
+- Monthly Charges Analysis
+- Customer Demographic Analysis
+- Interactive Filters and Slicers
 
-**Key Features:**
-- Executive KPI Dashboard
-- Revenue & Profitability Analysis
-- Year-over-Year Growth Analysis
-- Customer Segmentation & RFM Analysis
-- Regional Sales Performance
-- Sales Forecasting
-- Advanced DAX Measures
-- Interactive Drill-through & Tooltips
-- Row-Level Security (RLS)
+## 🛠️ Tools & Technologies
 
-**Technology Stack:**
-- Power BI Desktop
-- Power Query
-- DAX
-- Excel
-- SQL
+| Technology | Purpose |
+|---|---|
+| Power BI | Dashboard Development |
+| Power Query | Data Cleaning & Transformation |
+| DAX | Calculated Measures & KPIs |
+| Data Modeling | Data Relationships |
+| Excel / CSV | Dataset Management |
 
-**Dataset:** [Sample Superstore Dataset – Kaggle](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final)
+## 📊 Key Performance Indicators (KPIs)
 
-## 📅 Daily Project Roadmap
+- Total Customers
+- Churned Customers
+- Churn Rate (%)
+- Retained Customers
+- Retention Rate (%)
+- Average Monthly Charges
 
-| Day | Project | Status |
-|---|---|---|
-| Day 01 | Enterprise Sales Intelligence & Profitability Analytics | 🔄 In Progress |
-| Day 02 | Coming Soon | ⏳ |
-| Day 03 | Coming Soon | ⏳ |
-| Day 04 | Coming Soon | ⏳ |
-| Day 05 | Coming Soon | ⏳ |
+## 📂 Project Structure
 
-*Every day will cover a different business domain and a unique dashboard project.*
+```text
+Advanced-Customer-Churn-Analysis/
+│
+├── Dataset/
+│   └── customer_churn.csv
+│
+├── Dashboard/
+│   └── Customer_Churn_Analysis.pbix
+│
+├── Screenshots/
+│   └── dashboard.png
+│
+└── README.md
+```
 
-## 🛠️ Skills I'm Developing
+## 💡 Business Insights
 
-Power BI • Advanced DAX • Power Query • Data Modeling • SQL • Data Visualization • Business Intelligence • Data Storytelling
+This dashboard helps organizations:
 
-## 🌟 My Mission
+- Identify customer segments with higher churn.
+- Understand customer retention patterns.
+- Analyze contract and payment-related churn trends.
+- Develop targeted customer retention strategies.
+- Make data-driven business decisions.
 
-This is not just a 30-day challenge. It is a commitment to continuous learning and professional growth until I become a skilled Power BI Specialist.
+## 📈 Learning Outcomes
 
-**One Day. One Dashboard. One Step Closer to Mastery!**
+- Advanced Power BI dashboard development.
+- DAX calculations and KPI development.
+- Power Query data transformation.
+- Data modeling and visualization.
+- Business problem-solving through data analytics.
 
-If you find this journey interesting, don't forget to ⭐ Star this repository and follow my progress.
+## 🚀 My Challenge
 
-#PowerBI #DataAnalytics #BusinessIntelligence #PowerBISpecialist
+**Day 01 – #RoadToPowerBISpecialist**
+
+I am committed to building and sharing industry-level Power BI projects regularly to improve my technical and analytical skills.
+
+**One Day. One Project. One Step Closer to Mastery!**
+
+## 🤝 Connect With Me
+
+**Abhishek Kashyap**
+
+- LinkedIn: https://linkedin.com/in/abhishek-kashyap-b7962629b
+- GitHub: https://github.com/abhishekkashyap78
+- Portfolio: https://portfolioml-78.streamlit.app/
+
+---
+
+⭐ If you find this project useful, don't forget to star this repository!
+
+#PowerBI #CustomerChurn #DataAnalytics #DAX #PowerQuery #BusinessIntelligence
